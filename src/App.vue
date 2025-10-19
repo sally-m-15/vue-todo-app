@@ -59,7 +59,6 @@ let filteredItems = computed(()=>{
   })
 })
 
-// محتاجه ارجع لشرح ال localstorage
 watch(items, () => {
   localStorage.setItem('items', JSON.stringify(items.value));
 },{deep:true})
